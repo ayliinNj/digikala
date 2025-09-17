@@ -1,0 +1,14 @@
+div.original>div.iimg{
+width: 100%;
+height: 300px;
+text-align: center;
+display: block;
+position: relative;
+bottom: 130px;
+}
+div.original>div.iimg>img{
+margin-top: 20px;
+width: 320px;
+height: 250px;
+border-radius: 10px;
+}

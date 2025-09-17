@@ -1,0 +1,10 @@
+@font-face {
+    font-family:iran ;
+    src: url(../A-Iranian-Sans/Iranian\ Sans.ttf);
+}
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: iran;
+}

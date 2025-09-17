@@ -1,0 +1,167 @@
+div.menu{
+width: 100%;
+height: 50px;
+border-bottom: 1px solid #2b2b2b59 ;
+z-index: 100;
+position: relative;
+bottom: 50px;
+}
+
+div.menu>nav{
+width: 100%;
+height: inherit;
+}
+div.menu>nav>ul{
+width: inherit;
+height: inherit;
+list-style: none;
+padding-right:10px ;
+}
+div.menu>nav>ul>li{
+margin-right: 2px;
+display: inline-block;
+width: 120px;
+text-align: center;
+height: 30px;
+position: relative;
+line-height: 30px;
+
+}
+div.menu>nav>ul>li:nth-of-type(5){
+
+    border-left:1px solid #2b2b2b23;
+
+}
+div.menu>nav>ul>li:nth-of-type(4)>img{
+width: 17px;
+height: 15px;
+
+}
+
+div.menu>nav>ul>li>a{
+font-size: 12px;
+text-decoration: none;
+color:#2b2b2b;
+}
+
+div.menu>nav>ul>li>svg{
+position: relative;
+top: 3px;
+}
+
+div.menu>nav>ul>li>div.submenu{
+width: 80vw;
+height: 70vh;
+top: 30px;
+right: 0;
+background-color: rgb(225, 220, 220);
+position: absolute;
+z-index: 100;
+display: none;
+}
+
+div.menu>nav>ul>li:hover>div.submenu{
+display: block;
+
+}
+
+div.menu>nav>ul>li>div.submenu>ul{
+list-style: none;
+width: 200px;
+height: inherit;
+
+
+}
+
+div.menu>nav>ul>li>div.submenu>ul>li{
+margin-bottom:5px ;
+
+
+
+}
+
+
+div.menu>nav>ul>li>div.submenu>ul>li>a{
+font-size: 20px;
+text-decoration: none;
+color: #3b3b3b;
+
+}
+
+div.menu>nav>ul>li>div.submenu>ul>li:hover{
+    background-color: rgb(225, 225, 225);
+    transition: all 10ms linear;
+}
+
+div.menu>nav>ul>li>div.submenu>ul>li:hover>a{
+color: rgb(225, 72, 72);
+transition: all 100ms linear;
+
+}
+div.menu>nav>ul>li>div.submenu>ul>li>div.left{
+width:68vw ;
+height: 70vh;
+background-color: rgb(249, 252, 252);
+position: absolute;
+right: 200px;
+top: 0;
+display: none;
+}
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card{
+width:20% ;
+height: inherit;
+margin-right: 30px;
+display:inline-block;
+}
+
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card>ul{
+list-style: none;
+width: 100%;
+height: inherit;
+text-align: right;
+
+}
+
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card>ul>li{
+
+width: 100%;
+height: 40px;
+
+}
+
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card>ul>li>a{
+
+    text-decoration: none;
+color: gray;
+font-size: 13px;
+
+}
+
+
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card>ul>li:hover>a{
+color: rgb(218, 32, 69);
+
+}
+div.menu>nav>ul>div.shahr{
+position: relative;
+right:85% ;
+bottom: 30px;
+background-color: #FEF6EF;
+color:#F8A31E ;
+width:170px;
+height: 30px;
+border-radius: 10px;
+line-height: 30px;
+text-align: center;
+font-size: 10px;
+}
+
+div.menu>nav>ul>li>div.submenu>ul>li:hover>div.left{
+display: block;
+}
+
+
+
+
+
+

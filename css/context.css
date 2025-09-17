@@ -1,0 +1,12 @@
+div.context{
+width: 100%;
+height: 50px;
+position: relative;
+bottom: 110px;
+margin-right: 10px;
+}
+div.context>p{
+font-size: x-large;
+text-align: center;
+line-height: 50px;
+}

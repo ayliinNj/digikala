@@ -1,0 +1,50 @@
+
+div.original>div.story{
+  background-color: white;
+width: 100%;
+height:200px;
+margin: 2px auto;
+position: relative;
+bottom: 90px;
+}
+
+div.story .mystory {
+      width: 100%;
+      height: 100%;
+    }
+
+div.story  .swiper-slide {
+ 
+      text-align: center;
+      font-size: 16px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      width: 150px;
+      height: 150px;
+    
+    }
+
+div.story .swiper-slide>div.store>img {
+
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #C24198 ;
+
+    }
+
+    div.story.swiper-slide>span{
+font-size: 11px;
+font-weight: bold;
+padding: 1px;
+box-sizing: border-box;
+border: none;
+color: white;
+border-radius: 20px;
+background-color:  #D92F4E;
+position: relative;
+    }
+

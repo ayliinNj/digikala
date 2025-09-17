@@ -1,0 +1,239 @@
+footer{
+width: 100%;
+
+border-top: rgba(0, 0, 0, 0.267) solid 1px;
+}
+footer>div.form{
+width: 98%;
+height: 70px;
+}
+footer>div.form>img{
+width: 200px;
+padding-right: 20px;
+padding-top: 10px;
+}
+footer>div.baz{
+    width: 110px;
+    height: 30px;
+    font-size: small;
+    position: relative;
+    right: 1210px;
+    bottom: 100px;
+    border: rgba(0, 0, 0, 0.76) solid 1px;
+    border-radius:5px;
+}
+footer>div.baz>p{
+    padding-top: 5px;
+    color:rgba(0, 0, 0, 0.76);
+}
+footer>div.class{
+    font-size: small;
+    width: 900px;
+    height: 40px;
+  
+    display: inline-block;
+}
+footer>div.class>p{
+    display: inline-block;
+
+  position: relative;
+    top: 5px;
+    left: 20px;
+    border-left: rgba(0, 0, 0, 0.555) solid 1px;
+}
+footer>div.class>span{
+    display: inline-block;
+  position: relative;
+    top: 5px;
+    left: 20px;
+       border-left: rgba(0, 0, 0, 0.555) solid 1px;
+}
+footer>div.afew{
+width: 98%;
+}
+footer>div.afew>div.few{
+width: 250px;
+display: inline-block;
+text-align: center;
+}
+footer>div.afew>div.few>p{
+    font-size: small;
+}
+
+div.col{
+    width: 98%;
+height: 250px;
+position: relative;
+top: 30PX;
+}
+div.col>div.apart{
+    display: inline-block;
+
+}
+div.col>div.apart:nth-of-type(1){
+position: relative;
+width: 270px;
+right: 10px;
+}
+div.col>div.apart:nth-of-type(2){
+position: relative;
+bottom: 29px;
+width: 270px;
+right: 20px;
+}
+div.col>div.apart:nth-of-type(3){
+position: relative;
+bottom: 89px;
+width: 270px;
+right: 30px;
+}
+div.col>div.apart>p{
+    height: 30px;
+    font-size: small;
+    color: rgba(0, 0, 0, 0.699);
+}
+div.col>div.apart>h3{
+    height: 40px;
+
+}
+div.col>div.apart:nth-of-type(4){
+position: relative;
+bottom: 120px;
+right: 45px;
+}
+div.col>div.apart:nth-of-type(5){
+width: 440px;
+height: 100px;
+position: relative;
+bottom: 120px;
+right: 870px;
+}
+
+
+.imial {
+    position: relative;
+    top: 30px;
+    width: 100%;
+    height: 10px;
+    text-align: center;
+    font-size: small;
+  }
+
+  .searchbox {
+    display: inline-block;
+    background-color: #e6e6e6;
+    border-radius: 3px;
+    width: 300px;
+    height: 44px;
+    padding: 0 12px;
+    direction: rtl;
+    font-family: Vazirmatn, sans-serif;
+    line-height: 44px;
+    text-align: right;
+position: relative;
+left: 60px;
+    transform: translateY(-50%);
+  }
+
+  .searchbox input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    height: 100%;
+    vertical-align: middle;
+    width: calc(100% - 40px); 
+
+
+  }
+div.nm{
+position: relative;
+right: 1190px;
+bottom: 72px;
+width: 70px;
+height: 45px;
+background-color: #e6e6e6;
+border: rgba(0, 0, 0, 0.409) solid 1px;
+text-align: center;
+line-height: 45px;
+border-radius: 5px;
+
+}
+
+div.whole{
+    width: 98%;
+    height:80px;
+    background-color: #3C4B6D;
+    border-radius: 5px;
+    position: relative;
+    right: 20px;
+}
+div.whole>div.total{
+    display: inline-block;
+    padding-top: 10px;
+}
+div.whole>div.total:nth-of-type(1){
+width: 750px;
+}
+div.whole>div.total:nth-of-type(1)>img{
+ width: 50px;
+height: 50px;
+ padding-right: 10px;
+padding-top: 10px;
+
+}
+div.whole>div.total:nth-of-type(1)>h2{
+color: #ffffff;
+display: inline-block;
+position: relative;
+bottom: 15px;
+}
+div.whole>div.total:nth-of-type(5)>img{
+    width: 48px;
+    height: 44px;
+    background-color: #e6e6e6;
+    border: #e6e6e6 solid 1px;
+    border-radius: 5px;
+}
+div.whole>div.total:nth-of-type(2)>img{
+    width: 150px;
+    height: 44px;
+}
+
+div.article{
+width: 50%;
+position: relative;
+top:55px;
+}
+footer>div.br{
+ width: 50%;
+ position: relative;
+ bottom: 70px;
+}
+footer>div.br>div.single{
+display: inline-block;
+    width: 100px;
+    height: 100px;
+    position: relative;
+    right: 900px;
+    bottom: 600px;
+    border: rgba(0, 0, 0, 0.364) solid 1px;
+    border-radius: 5px;
+    text-align: center;
+    line-height: 100px;
+}
+
+footer>div.br>div.single>img{
+    width: 80px;
+    height: 80px;
+}
+footer>div.example{
+border-top: rgba(0, 0, 0, 0.272) solid 1px;
+text-align: center;
+color: rgba(0, 0, 0, 0.566);
+}
+div.digi{
+    position: relative;
+    top: 30px;
+}
+

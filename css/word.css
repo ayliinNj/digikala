@@ -1,0 +1,13 @@
+div.word{
+    width: 100%;
+    height: 40px;
+}
+div.word>p{
+    font-size: medium;
+}
+div.word>span{
+display: inline-block;
+padding-right: 1100px;
+font-size: medium;
+color: aqua;
+}

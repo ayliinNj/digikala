@@ -1,0 +1,10 @@
+div.one{
+width: 100%;
+text-align: center;
+
+}
+div.one>img{
+width: 98%;
+border-radius: 20px;
+
+}

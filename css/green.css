@@ -1,0 +1,18 @@
+div.green{
+width: 300px;
+height: 40px;
+background-color: rgb(56, 185, 56);
+border-radius: 30px;
+text-align: center;
+line-height: 40px;
+position: fixed;
+left: 5px;
+bottom: 20px;
+z-index: 100;
+}
+
+div.green>a{
+text-decoration: none;
+font-size: 18px;
+color: rgb(71, 69, 69);
+}

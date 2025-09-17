@@ -1,0 +1,60 @@
+.number {
+  width: 85%;
+  height: 300px; /* ارتفاع اسلایدر */
+margin-right: 80px;
+
+}
+
+.number .swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.number .swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+  height: 280px; /* ارتفاع هر اسلاید */
+  width: 400px;
+}
+
+.number .ber {
+  width: 100px;
+  height: 120px;
+  margin: 10px;
+}
+
+.number img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+.number h2{
+  color: rgb(63, 204, 157);
+  position: relative;
+  bottom: 10px;
+}
+.number span.text{
+  display: inline-block;
+  width: 120px;
+  font-size: medium;
+}
+.swiper-slide {
+
+  border-bottom: 1px solid #2b2b2b2f;
+}
+div.matn{
+height: 30px;
+width: 100%;
+text-align: center;
+}
+div.matn>p{
+font-size: x-large;
+position: relative;
+top: 10px;
+height: 50px;
+  font-family:iran ;
+}

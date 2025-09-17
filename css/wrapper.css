@@ -1,0 +1,42 @@
+
+.wrapper {
+    position: relative;
+    bottom: 90px;
+    left: 150px;
+    width: 100%;
+    height: 1px;
+    text-align: center;
+  }
+
+  .search-box {
+    display: inline-block;
+    background-color: #e6e6e6;
+    border-radius: 3px;
+    width: 600px;
+    height: 44px;
+    padding: 0 12px;
+    direction: rtl;
+    font-family: Vazirmatn, sans-serif;
+    line-height: 44px;
+    text-align: right;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .search-box svg {
+    vertical-align: middle;
+    margin-left: 10px;
+    stroke: #888;
+  }
+
+  .search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    height: 100%;
+    vertical-align: middle;
+    width: calc(100% - 40px); 
+
+  }

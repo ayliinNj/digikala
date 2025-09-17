@@ -1,0 +1,22 @@
+div.photo{
+width: 99%;
+height: 350px;
+position: relative;
+right: 60px;
+top: 30px;
+}
+div.photo>div.shot{
+width: 300px;
+height: 270px;
+border: 1px solid #2b2b2b77;
+display: inline-block;
+border-radius: 20px;
+}
+div.photo>div.shot>img{
+width: 300px;
+border-radius:10px;
+} 
+div.photo>div.shot>p{
+padding-right: 50px;
+padding-top: 5px;
+}

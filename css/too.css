@@ -1,0 +1,38 @@
+.too {
+  width: 85%;
+  height: 400px; /* ارتفاع اسلایدر */
+margin-right: 50px;
+position: relative;
+bottom: 140px;
+}
+
+.too .swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.too .swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+  height: 280px; /* ارتفاع هر اسلاید */
+}
+
+.too .to {
+  width: 100px;
+  height: 100px;
+}
+
+.too img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  
+}
+.too .swiper-slide span{
+display: block;
+}

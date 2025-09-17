@@ -1,0 +1,10 @@
+div.red>span{
+background-color: rgb(249, 40, 40);
+padding: 10px;
+border-radius: 100%;
+display: inline-block;
+position: fixed;
+right: 20px;
+bottom: 15px;
+z-index: 100;
+}

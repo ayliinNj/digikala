@@ -1,0 +1,104 @@
+div.shegeft{
+width: 96% ;
+height: 100px;
+margin-left: 90px;
+margin-bottom: 30px;
+background-color: rgb(215, 240, 216);
+border-radius: 14px;
+padding: 10px;
+box-sizing: border-box;
+position: relative;
+bottom: 130px;
+}
+div.shegeft>span.sh1{
+width: 100px;
+height: 100px;
+}
+div.shegeft>span.sh2{
+width: 250px;
+height: 100px;
+}
+
+div.shegeft>span.sh1>img{
+width: inherit;
+height: inherit;
+padding: 30px;
+padding-right: 20px;
+position: relative;
+bottom: 0;
+}
+div.shegeft>span.sh2>img{
+width: inherit;
+height: inherit;
+padding: 30px ;
+padding-right: 10px;
+position: relative; 
+bottom: 0;
+}
+
+div.shegeft>span.she{
+width: 120px;
+height: 40px;
+display: inline-block;
+font-size: 20px;
+font-weight: 700;
+border: 2px solid rgb(7, 160, 78);
+background-color: rgb(7, 160, 78); ;
+border-radius: 20px;
+padding: 5px;
+color: rgb(238, 246, 253);
+text-align: center;
+position: relative;
+bottom: 50px;
+line-height: 30px;
+font-size: small;
+}
+div.shegeft>a{
+width: 74px;
+height: 74px;
+text-decoration: none;
+position: relative;
+bottom: 30px;
+}
+div.shegeft>a>img{
+width: 70px;
+height: 70px;
+border-radius: 100%;
+display: inline-block;
+right: 170px;
+}
+div.shegeft>a>span{
+font-size: 14px;
+font-weight: bold;
+padding: 1px;
+box-sizing: border-box;
+border: none;
+color: white;
+border-radius: 20px;
+background-color:  #D92F4E;
+position: relative;
+left: 35px;
+}
+div.shegeft>span.bish{
+width: 150px;
+height: 15px;
+background-color: rgb(255, 255, 255);
+display:inline-block;
+border-radius: 100px;
+border: none;
+font-weight: bold;
+position: relative;
+text-align: 70px;
+color: rgb(8, 165, 86);
+padding: 20px;
+position: relative;
+bottom: 50px;
+text-align: center;
+font-size: small;
+line-height: 15px;
+}
+
+
+
+
+

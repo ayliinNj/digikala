@@ -1,0 +1,72 @@
+div.original>div.div4{
+ border-radius:5px ;
+    width: 95%;
+    height: 400px;
+   margin-right:30px;
+   text-align: center;
+   border: 1px solid rgba(0, 0, 0, 0.116);
+padding-top: 5px;
+position: relative;
+bottom: 180px;
+}
+div.original>div.div4>div.flex{
+width: 300px;
+height: 400px;
+display: inline-block;
+text-align: right;
+padding-top: 5px;
+
+}
+div.div4>div.flex:nth-of-type(1){
+
+border-left:1px solid rgba(0, 0, 0, 0.116);
+}
+
+div.div4>div.flex:nth-of-type(2){
+
+border-left:1px solid rgba(0, 0, 0, 0.116);
+}
+
+div.div4>div.flex:nth-of-type(3){
+
+border-left:1px solid rgba(0, 0, 0, 0.116) ;
+}
+div.original>div.div4>div.flex>p{
+color: rgba(44, 44, 44, 0.705);
+
+}
+div.original>div.div4>div.flex>img{
+    width: 140px;
+    height: 140px;
+    display: inline-block;
+    
+}
+div.flex>img:nth-of-type(1){
+border-bottom: 1px solid rgba(0, 0, 0, 0.116);
+
+
+}
+
+div.flex>img:nth-of-type(2){
+border-bottom: 1px solid rgba(0, 0, 0, 0.116);
+
+
+}
+
+div.flex>img:nth-of-type(3){
+border-left: 1px solid rgba(0, 0, 0, 0.116);
+
+
+}
+
+div.flex>img:nth-of-type(1){
+border-left: 1px solid rgba(0, 0, 0, 0.116);
+
+}
+div.original>div.div4>div.flex>a{
+color: rgba(12, 97, 97, 0.863);
+text-align: center;
+text-decoration: none;
+font-size: large;
+margin-right: 100px;
+}
